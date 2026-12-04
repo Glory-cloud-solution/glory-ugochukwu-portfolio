@@ -210,3 +210,13 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);-
 .cvmenu div{display:flex;gap:12px;justify-content:center;margin-top:10px;flex-wrap:wrap}
 .cvmenu a{color:#fff;background:rgba(255,255,255,.1);padding:8px 14px;border-radius:999px;text-decoration:none;font-size:13px}
 .cvmenu a:hover{background:var(--aqua);color:#06303A}
+
+.navright{display:flex;align-items:center;gap:12px;position:relative}
+.navcv{position:relative}
+.navcv summary{cursor:pointer;list-style:none;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);color:#fff;font:600 14px var(--display)}
+.navcv summary::-webkit-details-marker{display:none}
+.navcv summary:hover,.navcv[open] summary{background:rgba(255,255,255,.14);border-color:#fff}
+.navcv div{position:absolute;right:0;top:calc(100% + 10px);display:grid;gap:6px;min-width:220px;padding:10px;border-radius:14px;background:#fff;box-shadow:0 16px 40px rgba(0,0,0,.3)}
+.navcv a{color:var(--teal);text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:10px}
+.navcv a:hover{background:var(--aqua-soft)}
+.cvmenu summary{padding:9px 22px;font:700 14px var(--display);letter-spacing:.02em;color:#fff;border-color:rgba(255,255,255,.55)}

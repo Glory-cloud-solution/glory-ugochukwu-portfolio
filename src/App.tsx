@@ -574,9 +574,24 @@ export default function App() {
             <a href="#first30">First 30 days</a>
             <a href="#experience">Experience</a>
           </nav>
-          <a className="btn sm" href="#contact">
-            Get in touch
-          </a>
+          <div className="navright">
+            {hasCv && (
+              <details className="navcv">
+                <summary>Resume</summary>
+                <div>
+                  <a href={CV_FILES[0]} target="_blank" rel="noreferrer">
+                    Customer Success resume
+                  </a>
+                  <a href={CV_FILES[1]} target="_blank" rel="noreferrer">
+                    Customer Support resume
+                  </a>
+                </div>
+              </details>
+            )}
+            <a className="btn sm" href="#contact">
+              Get in touch
+            </a>
+          </div>
         </div>
       </header>
 
@@ -903,13 +918,13 @@ export default function App() {
         <span>Glory Ugochukwu. Open to work. Remote. Global.</span>
         {hasCv && (
         <details className="cvmenu">
-          <summary>CV</summary>
+          <summary>Resume</summary>
           <div>
             <a href="cv/Glory-Ugochukwu-Customer-Success-CV.pdf" target="_blank" rel="noreferrer">
-              Customer Success CV
+              Customer Success resume
             </a>
             <a href="cv/Glory-Ugochukwu-Customer-Support-CV.pdf" target="_blank" rel="noreferrer">
-              Customer Support CV
+              Customer Support resume
             </a>
           </div>
         </details>
